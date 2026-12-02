@@ -262,7 +262,7 @@
       }
     ],
     "pipeline": "textGeneration",
-    "tags": ["Great tool calling"]
+    "tags": []
   },
   {
     "id": 10,
@@ -440,7 +440,7 @@
       }
     ],
     "pipeline": "textGeneration",
-    "tags": ["Great tool calling"]
+    "tags": ["Agentic capabilities"]
   },
   {
     "id": 17,
@@ -646,7 +646,7 @@
     ],
     "pipeline": "imageAudioTextToText",
     "supportedFileFormat": ["jpeg", "jpg", "png", "mp3", "wav"],
-    "tags": [ "Best"]
+    "tags": ["Best", "Agentic capabilities"]
   },
   {
     "id": 28,
@@ -669,7 +669,7 @@
       }
     ],
     "pipeline": "textGeneration",
-    "tags": [ "Best"]
+    "tags": ["Best", "Agentic capabilities"]
   },
   {
     "id": 29,
