@@ -702,7 +702,7 @@
     "family": "Nanbeige4.3",
     "languages": ["English", "Chinese"],
     "thinking": false,
-    "toolCalling": false,
+    "toolCalling": true,
     "huggingfaceUrl": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF",
     "parts": [
       {
