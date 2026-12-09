@@ -714,5 +714,27 @@
     ],
     "pipeline": "featureExtraction",
     "tags": ["Recommended"]
+  },
+  {
+    "id": 31,
+    "name": "Nanbeige4.3",
+    "sizeGB": 2.79,
+    "parameterCountBillions": 3,
+    "author": "Nanbeige",
+    "family": "Nanbeige4.3",
+    "languages": ["English", "Chinese"],
+    "thinking": false,
+    "toolCalling": false,
+    "huggingfaceUrl": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF",
+    "parts": [
+      {
+        "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF/resolve/main/Nanbeige4.3-3B-Q4_K_M.gguf",
+        "fileName": "Nanbeige4.3-3B-Q4_K_M.gguf",
+        "type": "chat-model",
+        "sizeGB": 2.79
+      }
+    ],
+    "pipeline": "textGeneration",
+    "tags": ["Needs big context size"]
   }
 ]
